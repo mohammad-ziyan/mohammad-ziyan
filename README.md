@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Mohammad Ziyan Wani 👋
 
-<!--
-**mohammad-ziyan/mohammad-ziyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI & Robotics Engineer from Kashmir, India.
 
-Here are some ideas to get you started:
+I'm interested in developing intelligent machines that
+solve real-world problems through artificial intelligence,
+robotics and engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Current Project
+
+### KIWI — Agricultural Robotics
+Designing an intelligent agricultural robot for apple
+orchards in Kashmir.
+
+- Autonomous navigation
+- AI-powered crop monitoring
+- Offline computer vision
+- Embedded systems
+
+Currently in the planning and design phase.
+
+## 📚 Currently Exploring
+
+- Python and C++
+- Artificial Intelligence
+- Machine Learning
+- Arduino and Raspberry Pi
+- Electronics and Embedded Systems
+- 3D Printing and Mechanical Design
+
+## 🎯 Long-Term Vision
+
+To build intelligent robots that improve everyday life
+and make advanced technology more accessible.
+
+## 📍 Based in Kashmir, India
